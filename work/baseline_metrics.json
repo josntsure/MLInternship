@@ -1,0 +1,21 @@
+{
+  "n_pages": 30000,
+  "n_scored": 22006,
+  "base_rate_all": 0.542,
+  "base_rate_scored": 0.598,
+  "precision_at_20": 0.7,
+  "precision_at_50": 0.6,
+  "precision_at_200": 0.625,
+  "weights": {
+    "visibility": 0.55,
+    "stale_flag": 0.25,
+    "ctr_gap": 0.2
+  },
+  "inputs": [
+    "impressions_90d",
+    "days_since_last_update",
+    "avg_position",
+    "ctr",
+    "position_tier"
+  ]
+}
